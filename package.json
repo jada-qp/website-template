@@ -1,0 +1,12 @@
+﻿{
+  "name": "website-template",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "setup": "npm install && npm install --prefix frontend",
+    "dev": "concurrently \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
